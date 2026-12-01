@@ -94,6 +94,10 @@ as before.** Step by step: **[docs/INSTALL.md](docs/INSTALL.md)**.
 
 ## Hardware support
 
+The experimental [HGLRC Draco VRX port](br-external/board/draco/README.md)
+builds with `./build.sh draco`. It retains Draco's stock radio firmware and
+needs hardware validation; it is not included in the verified list below.
+
 Every device below is verified and has its firmware on the
 [releases page](https://github.com/gehee/fpvOS/releases/latest).
 
